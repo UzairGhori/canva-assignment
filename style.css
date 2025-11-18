@@ -1,0 +1,231 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: linear-gradient(
+        to bottom,
+        #a037ff,
+        #5b5bff,
+        #3ba0d9,
+        #15c9b7
+    );
+    color: white;
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 28px 60px;
+}
+
+/* Canva Logo */
+.logo {
+    font-family: "Yellowtail", cursive;
+    font-size: 48px;
+    font-weight: 400;
+}
+
+/* Navigation */
+.nav {
+    display: flex;
+    gap: 40px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    opacity: 0.9;
+}
+
+.nav a:hover {
+    opacity: 1;
+}
+
+/* Header Buttons */
+.buttons {
+    display: flex;
+    gap: 14px;
+}
+
+.btn {
+    padding: 10px 24px;
+    font-size: 16px;
+    border-radius: 14px; /* SQUARE-ROUNDED */
+    cursor: pointer;
+    border: none;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.signup {
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+}
+
+.login {
+    background: white;
+    color: black;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
+.hero-title {
+    font-size: 110px;
+    line-height: 1.1;
+    font-weight: 300;
+}
+
+.hero-title span {
+    font-size: 140px;
+    font-weight: 300;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 28px;
+    font-weight: 300;
+    margin-top: 40px;
+    line-height: 1.5;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Hero Buttons */
+.hero-buttons {
+    margin-top: 55px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.hero-btn {
+    padding: 18px 40px;
+    font-size: 22px;
+    border-radius: 16px; /* SQUARE-ROUNDED */
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.25s ease;
+    white-space: nowrap;
+}
+
+.white-btn {
+    background: white;
+    color: black;
+}
+
+.white-btn:hover {
+    transform: scale(1.04);
+}
+
+.dark-btn {
+    background: #375a63;
+    color: white;
+}
+
+.dark-btn:hover {
+    transform: scale(1.04);
+}
+
+/* Responsive */
+
+/* Large Tablets / Small Laptops */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 80px;
+    }
+    .hero-title span {
+        font-size: 100px;
+    }
+    .subtitle {
+        font-size: 24px;
+    }
+    .btn {
+        padding: 8px 20px;
+        font-size: 14px;
+    }
+}
+
+/* Tablets / Large Mobile */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 30px;
+    }
+
+    .nav {
+        display: none; /* hide nav on mobile */
+    }
+
+    .hero-title {
+        font-size: 60px;
+    }
+
+    .hero-title span {
+        font-size: 70px;
+    }
+
+    .subtitle {
+        font-size: 20px;
+        padding: 0 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .hero-btn {
+        padding: 14px 28px;
+        font-size: 18px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .logo {
+        font-size: 36px;
+    }
+
+    .hero-title {
+        font-size: 45px;
+    }
+
+    .hero-title span {
+        font-size: 50px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .hero-btn {
+        padding: 12px 24px;
+        font-size: 16px;
+    }
+
+    .header {
+        padding: 15px 20px;
+    }
+}
